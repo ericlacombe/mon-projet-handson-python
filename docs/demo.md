@@ -68,8 +68,9 @@ python -c "from app.app import app; app.run(debug=True, port=5001)"   # serveur 
 | Admin | admin@digimarket.fr | admin123 |
 | Client | client@digimarket.fr | client123 |
 
-## 🔵 ÉTAPE 3 — TERMINAL 2 : envoyer les requêtes HTTP
-Dans VS Code : Terminal → New Terminal (un 2ᵉ terminal s'ouvre à côté), puis :
+## 🔵 ÉTAPE 3 — TERMINAL 2 : envoyer les requêtes HTTP (client curl)
+Dans VS Code : Terminal → New Terminal (un 2ᵉ terminal s'ouvre à côté).
+💡 **Pour les `curl` seuls, ni le dossier projet ni le venv ne sont nécessaires** : `curl` est un outil système, il marche depuis n'importe quel dossier (même `~`). Le `cd` + `source venv/bin/activate` ci-dessous ne servent **que** pour l'étape 4 (`python -m pytest`, qui a besoin des dépendances du venv) :
 ```bash
 cd /home/blent/mon-projet-handson-python && source venv/bin/activate
 ```
