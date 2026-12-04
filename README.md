@@ -44,6 +44,8 @@
 Liens : Utilisateur 1—N Commande · Categorie 1—N Produit · Produit 1—N LigneCommande · Commande 1—N LigneCommande
 (détail complet dans `etape3-objets.md`, schéma ER + PK/FK/UK)
 
+Vue UML à voir sur **[docs/uml-projet.md](https://github.com/ericlacombe/mon-projet-handson-python/blob/main/docs/uml-projet.md)** — vue UML complète du projet en 3 familles (Structure / Comportement / Interaction), 10 diagrammes Mermaid rendus directement sur GitHub.
+
 ## Structure du projet (étape 4 → code étape 6, niveaux 🥉 ✅ fait / 🥈 ✅ fait / 🥇 ✅ fait)
 ```
 mon-projet-handson-python/
@@ -93,6 +95,8 @@ mon-projet-handson-python/
 | F3+F4 | `Order`, `OrderItem` | POST | `/api/commandes` | Client (Bearer) | 201 · 400 (stock/qte) · 401 (🥇 ✅) | `routes/commandes.py` |
 | F3+F4 | `Order` | GET | `/api/commandes[/<id>[/lignes]]` | Client **propriétaire** ou admin | 200 · 403 · 404 (🥇 ✅) | `routes/commandes.py` |
 | F3+F4 | `Order.statut` | PATCH | `/api/commandes/<id>/statut` | Admin (tout) / client_propriétaire (annulée) | 200 · 400 (transition 4.6) · 403 · 404 (🥇 ✅) | `routes/commandes.py` |
+
+Contrat API sur **[docs/docAPI.md](https://github.com/ericlacombe/mon-projet-handson-python/blob/main/docs/docAPI.md)** — documentation complète de l'API : chapitre 1 = contrat client (URL de base, auth `Bearer`, routes avec entrées/sorties JSON et codes HTTP), chapitre 2 = contexte interne (architecture, modèle de données, sécurité, traçabilité).
 
 ## Sécurité — la chaîne de protection de bout en bout
 
