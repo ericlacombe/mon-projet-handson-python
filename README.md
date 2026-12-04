@@ -111,6 +111,12 @@ Contrat API sur **[docs/docAPI.md](https://github.com/ericlacombe/mon-projet-han
 
 Détail complet : `docs/etape4-intermediaire.md` §4.11 (tableau des protections + conformité CDC).
 
+## Comment tester (étape 5)
+```bash
+pytest            # depuis la racine : lance tous les tests (32 tests : 🥉 1 + 🥈 13 + 🥇 18)
+```
+🎨 Schéma des interactions entre les tests (fixtures conftest.py ↔ fichiers de tests ↔ app/) : `docs/canva-tests.mmd`.
+
 ## Installation et lancement (étape 6)
 
 🎬 **Démo pas à pas (2 terminaux VS Code, commandes curl, comptes de démo, scénarios 200/201/204/400/401/403/404) → [docs/demo.md](docs/demo.md)**
@@ -121,12 +127,6 @@ pip install -r requirements.txt    # installe toutes les bibliothèques listées
 python -m app.app               # lance l'API sur http://127.0.0.1:5000 (depuis la racine)
 # 💡 au niveau 🥈 : créer d'abord un fichier .env avec SECRET_KEY=... (jamais commité)
 ```
-
-## Comment tester (étape 5)
-```bash
-pytest            # depuis la racine : lance tous les tests (32 tests : 🥉 1 + 🥈 13 + 🥇 18)
-```
-🎨 Schéma des interactions entre les tests (fixtures conftest.py ↔ fichiers de tests ↔ app/) : `docs/canva-tests.mmd`.
 
 ## Fichiers du projet (avec niveau)
 | Fichier | Niveau | Description |
