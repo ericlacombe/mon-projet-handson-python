@@ -388,7 +388,9 @@ Objectif : un petit code fonctionnel rapidement, sans que les fonctions essentie
 🧰 **En fin de projet** (niveau confirmé) :
 - README **complet** = livrable exigé par le CDC : installation, utilisation, description des fonctionnalités, documentation complète de l'API ;
 - matrice de traçabilité finale complète (chaque besoin du CDC couvert : besoin → cas → route → test → commit) ;
-- vérification des anti-patterns (pas de fonction de 100 lignes, pas d'imports circulaires, pas de logique métier mélangée au JSON).
+- vérification des anti-patterns (pas de fonction de 100 lignes, pas d'imports circulaires, pas de logique métier mélangée au JSON) ;
+- création de `docs/docAPI.md` : une **documentation complète de l'API** — chapitre 1 = contrat client (URL de base, auth `Bearer`, routes avec entrées/sorties JSON et codes HTTP), chapitre 2 = contexte interne (architecture, modèle de données, sécurité, traçabilité) ;
+- création de `docs/demo.md` : une documentation de **démo pas à pas** (2 terminaux VS Code, commandes `curl`, comptes de démo, scénarios 200/201/204/400/401/403/404).
 
 ### ⚠️ Pièges fréquents (vus en pratique)
 - **Import circulaire** : app.py importe routes/*.py, donc les routes ne doivent PAS importer app.py → la session partagée passe par `db.py` ;
